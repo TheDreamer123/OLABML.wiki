@@ -8,7 +8,7 @@
 * **`//` and `c`**
 * **`//` when you use this command, the compiler will not read anything after it. In essence a better way to comment.**
 
-* **`c` this command is used to clear the entire memory buffer efficiently. Code using this library can get really really *REALLY* big. And most compilers, including the one I used, can't handle big code. Use this command if your game takes too long to load. It clears the entire buffer so all cells will be back to zero!**
+* **`c` this command is used to clear the entire array efficiently. Code using this library can get really really *REALLY* big. And most parsers, including the one I used, can't handle big code. Use this command if your game takes too long to load. It clears the entire array at once so all cells will go back to zero!**
 
 **Next, you must know how the library loads your scripts and makes magic with them!**
 
