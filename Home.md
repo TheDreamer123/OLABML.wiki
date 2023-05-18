@@ -1,0 +1,13 @@
+# So you decided to mod Mincraft with Brainfuck... Very well...
+**I would ask why, but whatever, let me cover the basics:**
+
+**The first thing you must know about this library is that it adds 2 special commands:**
+* **`//` and `c`**
+* **`//` when you use this command, the compiler will not read anything after it. In essence a better way to comment.**
+
+* **`c` this command is used to clear the entire memory buffer efficiently. Code using this library can get really really *REALLY* big. And most compilers, including the one I used, can't handle big code. Use this command if your game takes too long to load. It clears the entire buffer so all cells will be back to zero!**
+
+**Next, you must know how the library loads your scripts and makes magic with them!**
+
+# How the library runs code
+**It's quite simple, actually. It compiles your code into a string, reads the compiled string and uses that to create your stuff.**
