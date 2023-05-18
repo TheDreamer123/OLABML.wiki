@@ -1,3 +1,6 @@
+# BEFORE ANYTHING ELSE!!!
+**This library was designed *specifically* for Fabric. I did my best and try adding compatibility with Quilt but I do not guarantee it will work!!!** 
+
 # So you decided to mod Mincraft with Brainfuck... Very well then...
 **I would ask why, but whatever, let me cover the basics:**
 
