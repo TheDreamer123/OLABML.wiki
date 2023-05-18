@@ -13,3 +13,5 @@
 **It's quite simple, actually. It compiles your code into a string, reads the compiled string and uses that to create your stuff.**
 
 **All executed lines have to end with a semicolon!**
+
+**And the commands are *NOT* case-sensitive! You can write your code like nAmE and the library will understand!**
