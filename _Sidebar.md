@@ -1,0 +1,1 @@
+[Basics](https://github.com/TheDreamer123/OLABML/wiki)
