@@ -15,3 +15,8 @@
 **All executed lines have to end with a semicolon!**
 
 **And the commands are *NOT* case-sensitive! You can write your code like nAmE and the library will understand!**
+
+# How do I get my code to run?
+**Ah! A very good question! The library detects if you're in developer mode, if it does, it'll look for a `brainfuck-src` in your `resources`folder.
+
+**Simply paste your scripts inside this folder. No need for further setup, download the jar, put it inside the mods folder, create a `brainfuck-src` folder on your `resources` folder, place all your scripts there and build the jar like normal.**
