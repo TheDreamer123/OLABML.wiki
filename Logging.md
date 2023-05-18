@@ -1,5 +1,11 @@
 # How to log Minecraft with this monst- Library?
-**Quite simple, my friend! Simply write Brainfuck code that when executed looks like this:**
+**Before starting, logging requires a mod name set.**
+
+**If you haven't already, read the page [here](https://github.com/TheDreamer123/OLABML/wiki/Mod-name).**
+
+**Got it? Great (or not)! Back to the tutorial!**
+
+**Quite simple, my friend! Simply write Brainfuck code that when executed looks something like this:**
 
 `LOG message="Your log message goes here.";`
 
