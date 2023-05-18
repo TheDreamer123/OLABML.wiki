@@ -1,4 +1,4 @@
-# How to log Minecraft with this monst- Library?
+# How do I log Minecraft with this monst- Library?
 **Before starting, logging requires a mod name set.**
 
 **If you haven't already, read the page [here](https://github.com/TheDreamer123/OLABML/wiki/Mod-name).**
