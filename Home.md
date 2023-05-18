@@ -11,3 +11,5 @@
 
 # How the library runs code
 **It's quite simple, actually. It compiles your code into a string, reads the compiled string and uses that to create your stuff.**
+
+**All executed lines have to end with a semicolon!**
