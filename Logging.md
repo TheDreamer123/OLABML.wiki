@@ -1,9 +1,9 @@
 # How do I log Minecraft with this monst- Library?
 **Before starting, logging requires a mod name set.**
 
-**If you haven't already, read the page [here](https://github.com/TheDreamer123/OLABML/wiki/Mod-name).**
+**If you haven't already, read the page [here](https://github.com/TheDreamer123/OLABML/wiki/Mod-name#what-about-my-mods-name)!**
 
-**Got it? Great (or not)! Back to the tutorial!**
+**Got it? Great (or maybe not)! Back to the tutorial!**
 
 **Quite simple, my friend! Simply write Brainfuck code that when executed looks something like this:**
 
