@@ -25,4 +25,4 @@
     * **`uncommon` - If your item is to be considered uncommon (totem of undying);**
     * **`rare` - If your item is to be considered rare (music discs);**
     * **`epic` - If your item is to be considered epic (enchanted golden apple).**
-* **`remainder` - Used if you want your item to leave something when used in a crafting table (milk bucket after being used to ~~bake~~ manufacture a cake), the resulting item can either be modded or not (`cool-mod-someone-else-made:i-am-also-cool`) in case of vanilla items, the namespace can be omitted (`dirt`);
+* **`remainder` - Used if you want your item to leave something when used in a crafting table (milk bucket after being used to ~~bake~~ manufacture a cake), the resulting item can either be modded or not (`cool-mod-someone-else-made:i-am-also-cool`) in case of vanilla items, the namespace can be omitted (`dirt`);**
