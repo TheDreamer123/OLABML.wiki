@@ -26,7 +26,15 @@
     * **`rare` - If your item is to be considered rare (music discs);**
     * **`epic` - If your item is to be considered epic (enchanted golden apple).**
 * **`remainder` - Used if you want your item to leave something when used in a crafting table (milk bucket after being used to ~~bake~~ manufacture a cake), the resulting item can either be modded (`remainder="cool-mod-someone-else-made:i-am-also-cool"`) or not (`remainder="minecraft:obsidian"`). In the case of vanilla items, the namespace can be omitted (`remainder="dirt"`);**
-* **`groups` - This parameter is used to define which item groups will your custom item appear on (only vanilla groups, sadly), you use a comma to separate each group (`groups="building_blocks,colored_blocks"`). The possible options are:**
-    * **`building_blocks` - To add your item to the building blocks group;**
-    * **`building_blocks` - To add your item to the building blocks group;**
-    * **`building_blocks` - To add your item to the building blocks group;**
+* **`groups` - This parameter is used to define which item groups will your custom item appear on (only vanilla groups, sadly), you use a comma to separate each group (`groups="building_blocks,colored_blocks"`). Just to let you know, the same group is allowed more than once, do with this information what you will. The possible options are:**
+    * **`building_blocks` - To add your item to the `Building Blocks` group;**
+    * **`colored_blocks` - To add your item to the `Colored Blocks` group;**
+    * **`natural` - To add your item to the `Natural Blocks` group;**
+    * **`functional` - To add your item to the `Functional Blocks` group;**
+    * **`redstone` - To add your item to the `Redstone Blocks` group;**
+    * **`tools` - To add your item to the `Tools & Utilities` group;**
+    * **`combat` - To add your item to the `Combad` group;**
+    * **`food_and_drink` - To add your item to the `Food & Drinks` group;**
+    * **`ingredients` - To add your item to the `Ingredients` group;**
+    * **`spawn_eggs` - To add your item to the `Spawn Eggs` group;**
+    * **`operator` - To add your item to the `Operator Utilities` group;**
