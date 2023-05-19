@@ -1,4 +1,27 @@
-# Logging is lame, how about the real stuff?
+# Logging is lame, how about the real stuff? Items, perhaps?
 **Alright, alright, I hear you, jeez...**
 
 **⚠ WARNING ⚠ From this point on, the line between average Java "Hello World!" program size code and Gott Ist Tot size code begins to fade away, and quickly, very very very very very quickly. Be ready for what's possibly one of the worst monsters you'll code in your entire life...**
+
+**After this point, I highly recommend dividing it by parts and constantly clearing the array using the `c` command. If you don't know about it, it's a custom command for my library, you can read about it [here](https://github.com/TheDreamer123/OLABML/wiki#so-you-decided-to-mod-mincraft-with-brainfuck-very-well-then)!**
+
+**With that said... ~~Please no~~...**
+
+**Before starting, you might want to set a [mod ID](https://github.com/TheDreamer123/OLABML/wiki/Mod-ID#what-about-my-mods-id) first, this might save you if you forget to put the ID where it belongs.**
+
+**Done? Good to know (why are you still doing this?)!**
+
+**Let's create your first item! Your compiled code should look something like this:**
+
+`ITEM name="your-item-name";`
+
+**When creating an item, you have the following parameters available:**
+
+* **`name` - This is the only required parameter. Everything else is optional. It is used to register your item, whatever name you use here, will be your item's registry ID. It's where the [mod ID](https://github.com/TheDreamer123/OLABML/wiki/Mod-ID#what-about-my-mods-id) comes into play. You can either provide the namespace (`brainfuck-mod:cool-item`) or only provide the name (`cool-item`). In the first case, it'll use `brainfuck-mod` as the namespace, in the second case, it uses the mod ID you set, crashing the game if it's not found. The game also crashes if this parameter is not found.**
+* **`fireproof` - This parameter takes a boolean, by setting the boolean to true, it makes your item fireproof `fireproof="true"`;**
+* **`maxCount` - This parameter defines the maximum stack for your item, if you want your item to stack up to 4 items, you'd write `maxCount=4`;**
+* **`rarity` - Your item's rarity. It takes a string that corresponds to the rarity you pretend to use:**
+    * **`common` - If your item is to be considered common (majority of items). It is also the default value;**
+    * **`uncommon` - If your item is to be considered uncommon (totem of undying);**
+    * **`rare` - If your item is to be considered rare (music discs);**
+    * **`epic` - If your item is to be considered epic (enchanted golden apple).**
