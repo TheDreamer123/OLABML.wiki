@@ -18,13 +18,13 @@
 **When creating an item, you have the following parameters available:**
 
 * **`name` - This is the only required parameter. Everything else is optional. It is used to register your item, whatever name you use here, will be your item's registry ID. It's where the [mod ID](https://github.com/TheDreamer123/OLABML/wiki/Mod-ID#what-about-my-mods-id) comes into play. You can either provide the namespace (`brainfuck-mod:cool-item`) or only provide the name (`cool-item`). In the first case, it'll use `brainfuck-mod` as the namespace, in the second case, it uses the mod ID you set, crashing the game if it's not found. The game also crashes if this parameter is not found.**
-* **`fireproof` - This parameter takes a boolean, by setting the boolean to true, it makes your item fireproof `fireproof="true"`;**
-* **`maxCount` - This parameter defines the maximum stack for your item, if you want your item to stack up to 4 items, you'd write `maxCount=4`;**
-* **`rarity` - Your item's rarity. It takes a string that corresponds to the rarity you pretend to use (`rarity="uncommon"):**
-    * **`common` - If your item is to be considered common (majority of items). It is also the default value;**
-    * **`uncommon` - If your item is to be considered uncommon (totem of undying);**
-    * **`rare` - If your item is to be considered rare (music discs);**
-    * **`epic` - If your item is to be considered epic (enchanted golden apple).**
+* **`fireproof` - This parameter takes a boolean, by setting the boolean to `true`, it makes your item fireproof (`fireproof="true"`);**
+* **`maxCount` - This parameter defines the maximum stack size for your item (`maxCount=4`);**
+* **`rarity` - Your item's rarity. It takes a string that corresponds to the rarity you pretend to use (`rarity="uncommon"`):**
+    * **`common` - If your item is to be considered `common` (majority of items). It is also the default value;**
+    * **`uncommon` - If your item is to be considered `uncommon` (totem of undying);**
+    * **`rare` - If your item is to be considered `rare` (music discs);**
+    * **`epic` - If your item is to be considered `epic` (enchanted golden apple).**
 * **`remainder` - Used if you want your item to leave something when used in a crafting table (milk bucket after being used to ~~bake~~ manufacture a cake), the resulting item can either be modded (`remainder="cool-mod-someone-else-made:i-am-also-cool"`) or not (`remainder="minecraft:obsidian"`). In the case of vanilla items, the namespace can be omitted (`remainder="dirt"`);**
 * **`groups` - This parameter is used to define which item groups will your custom item appear on (only vanilla groups, sadly), you use a comma to separate each group (`groups="building_blocks,colored_blocks"`). Just to let you know, the same group is allowed more than once, do with this information what you will. The possible options are:**
     * **`building_blocks` - To add your item to the `Building Blocks` group;**
@@ -41,3 +41,5 @@
 
 # I am hungy, how do I make my item make me not hungy?
 **Food is a tad more complex than all these combined, so, for the sake of your sanity (please tell me you're sane and that you're stopping here...), I made it a different topic!**
+
+**The first thing you should do when coding food items, is add a `food` parameter, it takes a boolean and when `true`. makes your item a food item (`food="true"`).**
