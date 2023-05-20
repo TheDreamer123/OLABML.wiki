@@ -9,7 +9,8 @@
 
 **The `NAME` command can only take one parameter, and that is `name`**
 
-**So, let's say your mod's name is Brainfuck Mod.**
+# Example. Now.
+**Okay, okay, let's say your mod's name is `Brainfuck Mod`.**
 
 **Your code should look something like this:**
 
