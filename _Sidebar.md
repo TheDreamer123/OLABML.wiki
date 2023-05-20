@@ -10,6 +10,7 @@
 
 # [Mod name](https://github.com/TheDreamer123/OLABML/wiki/Mod-name)
 1. [What about my mod's name?](https://github.com/TheDreamer123/OLABML/wiki/Mod-name#what-about-my-mods-name)
+2. [Example. Now.](https://github.com/TheDreamer123/OLABML/wiki/Mod-name#example-now)
 
 # [Logging](https://github.com/TheDreamer123/OLABML/wiki/Logging)
 1. [How do I log Minecraft with this monst- Library?](https://github.com/TheDreamer123/OLABML/wiki/Logging#how-do-i-log-minecraft-with-this-monst--library)
