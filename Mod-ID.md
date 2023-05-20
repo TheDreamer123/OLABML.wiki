@@ -11,7 +11,8 @@
 
 **The `MODID` command can only take one parameter, `id`.**
 
-**So, let's say your mod's ID is brainfuck-mod.**
+# No example?
+**FINE, let's say your mod's ID is `brainfuck-mod`.**
 
 **Your code should look something like this:**
 
