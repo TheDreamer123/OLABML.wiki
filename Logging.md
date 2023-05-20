@@ -18,7 +18,8 @@
     * **`warn` - For a warning log;**
     * **`error` - For an error log.**
 
-**So, let's say you want to log "Hello World!" as a warning.**
+# I am not seeing any examples...
+**Jeez, here, let's say you want to log `Hello World!` as a `warning`.**
 
 **Your code should look something like this:**
 
