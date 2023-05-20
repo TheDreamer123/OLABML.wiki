@@ -38,6 +38,6 @@
     * **`ingredients` - To add your item to the `Ingredients` group;**
     * **`spawn_eggs` - To add your item to the `Spawn Eggs` group;**
     * **`operator` - To add your item to the `Operator Utilities` group;**
-* **Food is a tad more complex than all these combined so for your sanity, [I made it a different topic]()!**
+* **Food is a tad more complex than all these combined so for your sanity, [I made it a different topic](https://github.com/TheDreamer123/OLABML/wiki/Items#i-am-hungy-how-do-i-make-my-item-make-me-not-hungy)!**
 
 # I am hungy, how do I make my item make me not hungy?
