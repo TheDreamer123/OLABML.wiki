@@ -38,3 +38,6 @@
     * **`ingredients` - To add your item to the `Ingredients` group;**
     * **`spawn_eggs` - To add your item to the `Spawn Eggs` group;**
     * **`operator` - To add your item to the `Operator Utilities` group;**
+* **Food is a tad more complex than all these combined so for your sanity, [I made it a different topic]()!**
+
+# I am hungy, how do I make my item make me not hungy?
