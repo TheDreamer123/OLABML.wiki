@@ -14,4 +14,4 @@
 
 # [Logging](https://github.com/TheDreamer123/OLABML/wiki/Logging)
 1. [How do I log Minecraft with this monst- Library?](https://github.com/TheDreamer123/OLABML/wiki/Logging#how-do-i-log-minecraft-with-this-monst--library)
-2. [I'm not seeing any examples...]()
+2. [I am not seeing any examples...](https://github.com/TheDreamer123/OLABML/wiki/Logging#i-am-not-seeing-any-examples)
