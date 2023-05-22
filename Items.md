@@ -19,7 +19,7 @@
 
 * **`name` - This is the only required parameter. Everything else is optional. It is used to register your item, whatever name you use here, will be your item's registry ID. It's where the [mod ID](https://github.com/TheDreamer123/OLABML/wiki/Mod-ID#what-about-my-mods-id) comes into play. You can either provide the namespace (`brainfuck-mod:cool-item`) or only provide the name (`cool-item`). In the first case, it'll use `brainfuck-mod` as the namespace, in the second case, it uses the mod ID you set, crashing the game if it's not found. The game also crashes if this parameter is not found.**
 * **`fireproof` - This parameter takes a boolean, by setting the boolean to `true`, it makes your item fireproof (`fireproof="true"`);**
-* **`food` - This parameter takes a boolea, by setting the boolean to `true`, it makes your item a food item (`food="true"`). Food is quite a complex task so, for the sake of your sanity (please tell me you're sane and that you're stopping here...), I made it a [different topic](#);**
+* **`food` - This parameter takes a boolean, by setting the boolean to `true`, it makes your item a food item (`food="true"`). Food is quite a complex task so, for the sake of your sanity (please tell me you're sane and that you're stopping here...), I made it a [different topic](#);**
 * **`maxCount` - This parameter defines the maximum stack size for your item (`maxCount=4`);**
 * **`rarity` - Your item's rarity. It takes a string that corresponds to the rarity you pretend to use (`rarity="uncommon"`):**
     * **`common` - If your item is to be considered `common` (majority of items). It is also the default value;**
@@ -93,4 +93,4 @@
 
 `ITEM name="brainfuck-mod:test" maxCount=4 food="true" hunger=4 saturation=0.3 effect0="id=\"speed\" duration=1200 amplifier=2 chance=0.3";`
 
-And congratulations! Your first Brainfuck item was coded!
+**And congratulations! Your first Brainfuck item was coded!**
