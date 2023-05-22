@@ -54,7 +54,7 @@
 * **`snack` - This parameter takes a boolean, if the boolean value is `true` (`snack="true"`), the item will be consumed in half the expected time;**
 * **`effectX` - The most complex of 'em all... In order to add effects, you'll write effect0, effect1, effect2... The last effect applied is the last consecutive, so, if you have effect0, effect2, only effect0 will be applied. An effect can take the following parameters:**
 
-    **BEFORE ANYTHING!!! As these are parameters inside a parameter, any time you have to use a quote, you should use \", otherwise the library will mess up.**
+    **BEFORE ANYTHING!!! As these are parameters inside a parameter, any time you have to use a quote, you should use \\", otherwise the library will mess up.**
     * **`id` - The effect's ID, can be a modded effect (`effectX="id=\"statuz-effectz:hey-there-hello\""`) or not (`effectX="id=\"minecraft:regeneration\""`). In the case of vanilla effects, the namespace can be omitted (`effectX="id=\"absorption\""`);**
     * **`duration` - The amount of time in ticks the effect will last (`effectX="duration=1200"`), if not provided, the effect will last for 600 ticks or 30 seconds;**
     * **`ambient` - The strength of the effect (`effectX="amplifier=3"`), if not provided, the effect will have an amplifier of 0;**
