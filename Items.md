@@ -53,4 +53,11 @@
 * **`saturation` - This parameter takes a float (`saturation=0.2`), whatever value it is, it's the amount of saturation it restores when consumed;**
 * **`snack` - This parameter takes a boolean, if the boolean value is `true` (`snack="true"`), the item will be consumed in half the expected time;**
 * **`effectX` - The most complex of 'em all... In order to add effects, you'll write effect0, effect1, effect2... The last effect applied is the last consecutive, so, if you have effect0, effect2, only effect0 will be applied. An effect can take the following parameters:**
-    * **`id` - The effect's ID, can be a modded effect (`id="statuz-effectz:hey-there-hello"`) or not (`id="minecraft:regeneration"`). In the case of vanilla effects, the namespace can be omitted (`id="absorption"`);**
+
+    **BEFORE ANYTHING!!! As these are parameters inside a parameter, any time you have to use a quote, you should use \", otherwise the library will mess up.**
+    * **`id` - The effect's ID, can be a modded effect (`effectX="id=\"statuz-effectz:hey-there-hello\""`) or not (`effectX="id=\"minecraft:regeneration\""`). In the case of vanilla effects, the namespace can be omitted (`effectX="id=\"absorption\""`);**
+    * **`duration` - The amount of time in ticks the effect will last (`effectX="duration=1200"`), if not provided, the effect will last for 600 ticks or 30 seconds;**
+    * **`ambient` - The strength of the effect (`effectX="amplifier=3"`), if not provided, the effect will have an amplifier of 0;**
+    * **`showParticles` - This parameter takes a boolean, if the boolean value is `true` (`effectX="showParticles=\"true\""`), the particles will be visible;**
+    * **`showIcon` - This parameter takes a boolean, if the boolean value is `true` (`effectX="showIcon=\"true\""`), the effect's icon will appear in-game;**
+    * **`chance` - This parameter dictates the chance of a player having this effect (`effectX="chance=0.5"`), goes from 0.0 to 1.0, takes a float.**
