@@ -44,6 +44,11 @@
 **Food, huh... Alright.**
 
 **If you wish to make your item a more complex food item, you can use these parameters:**
-* **`drink` - This parameter takes a boolean, if the boolean value is `true` (`drink="true"` ) then it'll be considered a drink (potions);`
+* **`drink` - This parameter takes a boolean, if the boolean value is `true` (`drink="true"` ), then it'll be considered a drink (potions);`**
 * **`result` - Used if you want your item to leave something when consumed (mushroom stew), the resulting item can either be modded (`result="foo-bottles:bar-bottle"`) or not (`result="minecraft:glass_bottle"`). In the case of vanilla items, the namespace can be omitted (`result="bowl"`);**
-* **`noBurp` - This parameter takes a boolean, if the boolean value is `true` (`noBurp="true"` ) the burp sound after consumption will not play;`
+* **`noBurp` - This parameter takes a boolean, if the boolean value is `true` (`noBurp="true"` ), the burp sound after consumption will not play;`**
+* **`alwaysEdible` - This parameter takes a boolean, if the boolean value is `true` (`alwaysEdible="true"`), the item can always be consumed;**
+* **`hunger` - This parameter takes an integer (`hunger=2`), whatever value it is, it's the amount of hunger it restores when consumed;**
+* **`meat` - This parameter takes a boolean, if the boolean value is `true` (`meat="true"`), it can be eaten by wolves;**
+* **`saturation` - This parameter takes a float (`saturation=0.2`), whatever value it is, it's the amount of saturation it restores when consumed;**
+* **`snack` - This parameter takes a boolean, if the boolean value is `true` (`snack="true"`), the item will be consumed in half the expected time;**
