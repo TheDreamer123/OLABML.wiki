@@ -61,3 +61,30 @@
     * **`showParticles` - This parameter takes a boolean, if the boolean value is `true` (`effectX="showParticles=\"true\""`), the particles will be visible;**
     * **`showIcon` - This parameter takes a boolean, if the boolean value is `true` (`effectX="showIcon=\"true\""`), the effect's icon will appear in-game;**
     * **`chance` - This parameter dictates the chance of a player having this effect (`effectX="chance=0.5"`), goes from 0.0 to 1.0, takes a float.**
+
+# For the love of God... I need an example.
+**Yeah, yeah, you shouldn't be using this in the first place.**
+
+**But whatever, let's say you want an item named `brainfuck-mod:test` that stacks up to 4, regenerates 4 hunger points, 0.3 saturation points and has a 30% chance of giving speed 3 for 1 minute when consumed.**
+
+**Your code should look something like:**
+```brainfuck
+-[------->+<]>.+++++++++++.[----->+<]>+.++++++++.-----[->++++<]>.+[----->+<]>+.-------------.++++++++++++.--------.
+-[++++>-----<]>.+[-->+<]>+++.-[->+++<]>-.[--->+<]>----.+++[->+++<]>++.++++++++.+++++.--------.-[--->+<]>--.+[->+++<]>+
+.++++++++.+++[----->++<]>+.-[-->+++++<]>-.++.-----------.[----->+++<]>--.[->++<]>.+++[->+++<]>.[--->+<]>----.+.[-->+++++<]>
+.--.+[----->+<]>.------------.+[--->+<]>++.[-->+<]>+++++++.+[--->+<]>+++.++++++.-------.++++++.[-->+<]>+++.---------.-[--->++<]>--
+.++[->+++<]>.+++++++++..-----------.[++++>-----<]>.+[-->+<]>+++.[----->++<]>.--.+++.++[->+++<]>.+[--->+<]>.--.-[--->++<]>--
+.[--->+<]>---.-------.-------.--.+++++++++++++.[-->+<]>++++.---------.-[--->++<]>--.---[->++++<]>-.++[->+++<]>++.--[--->+<]>-
+.+.---.+++[->+++<]>++.--[--->+<]>-.-----------.++++++.-.[------>+<]>.[->+++++<]>-.--.+++++.[--->++<]>--.+[->+++<]>++.+..-.--
+.-[--->+<]>--.[++>---<]>++.+[----->+<]>.+[-->+<]>+++.+[->+++<]>.-----.[++++>-----<]>.+[-->+++<]>-.-[->++++++<]>.[----->++<]>-
+.---.-----------..-.--------.-[->++++++<]>.--.+[->+++<]>+.--[--->+<]>-.---.+++[->+++<]>++.--[--->+<]>-.-----------.++++++.-
+.[------>+<]>.[->+++++<]>.+.--..[--->++<]>.[->+++<]>+.++++++++++++.+++.----.---.---.+++.----.+++++++++++++.[-->+<]>++++
+.-----------.--[--->++<]>.+[->+++<]>.+++++.-------.+++++++++++++.-----------.++.-[++++>-----<]>.[->+++++<]>-.--.+++++.
+[--->++<]>.[----->+<]>+.
+```
+
+**Which when compiled, would translate to something like:**
+
+`ITEM name="brainfuck-mod:test" maxCount=4 food="true" hunger=4 saturation=0.3 effect0="id=\"speed\" duration=1200 amplifier=2 chance=0.3";`
+
+And congratulations! Your first Brainfuck item was coded!
