@@ -20,3 +20,5 @@
 1. [Logging is lame, how about the real stuff? Items, perhaps?](https://github.com/TheDreamer123/OLABML/wiki/Items#logging-is-lame-how-about-the-real-stuff-items-perhaps)
 2. [I am hungy, how do I make my item make me not hungy?](https://github.com/TheDreamer123/OLABML/wiki/Items#i-am-hungy-how-do-i-make-my-item-make-me-not-hungy)
 3. [For the love of God... I need an example.](https://github.com/TheDreamer123/OLABML/wiki/Items#for-the-love-of-god-i-need-an-example)
+
+# [Blocks](https://github.com/TheDreamer123/OLABML/wiki/Blocks)
