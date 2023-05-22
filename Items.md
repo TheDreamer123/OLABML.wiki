@@ -52,3 +52,5 @@
 * **`meat` - This parameter takes a boolean, if the boolean value is `true` (`meat="true"`), it can be eaten by wolves;**
 * **`saturation` - This parameter takes a float (`saturation=0.2`), whatever value it is, it's the amount of saturation it restores when consumed;**
 * **`snack` - This parameter takes a boolean, if the boolean value is `true` (`snack="true"`), the item will be consumed in half the expected time;**
+* **`effectX` - The most complex of 'em all... In order to add effects, you'll write effect0, effect1, effect2... The last effect applied is the last consecutive, so, if you have effect0, effect2, only effect0 will be applied. An effect can take the following parameters:**
+    * **`id` - The effect's ID, can be a modded effect (`id="statuz-effectz:hey-there-hello"`) or not (`id="minecraft:regeneration"`). In the case of vanilla effects, the namespace can be omitted (`id="absorption"`);**
