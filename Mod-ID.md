@@ -3,7 +3,7 @@
 
 **This command is only required if you decide to add `ITEMS` and `BLOCKS` and only if you decide not to put your mod's id right on their name.**
 
-**With that out of the way, let's learn how to use the ´MODID` command.**
+**With that out of the way, let's learn how to use the `MODID` command.**
 
 **When registering your mod's ID, you want your compiled code to look something like:**
 
