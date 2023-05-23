@@ -34,4 +34,4 @@
 
 `LOG message="Hello World!" type="warn";`
 
-**And that's it! Congratulations (please stop here)! You just logged Minecraft by using Brainfuck!**
+**And that's it! Congratulations (please stop here)! You just logged Minecraft with Brainfuck!**
