@@ -46,7 +46,7 @@
 **If you wish to make your item a more complex food item, you can use these parameters:**
 * **`drink` - This parameter takes a boolean, if the boolean value is `true` (`drink="true"` ), then it'll be considered a drink (potions);**
 * **`result` - Used if you want your item to leave something when consumed (mushroom stew), the resulting item can either be modded (`result="foo-bottles:bar-bottle"`) or not (`result="minecraft:glass_bottle"`). In the case of vanilla items, the namespace can be omitted (`result="bowl"`);**
-* **`noBurp` - This parameter takes a boolean, if the boolean value is `true` (`noBurp="true"` ), the burp sound after consumption will not play;`**
+* **`noBurp` - This parameter takes a boolean, if the boolean value is `true` (`noBurp="true"` ), the burp sound after consumption will not play;**
 * **`alwaysEdible` - This parameter takes a boolean, if the boolean value is `true` (`alwaysEdible="true"`), the item can always be consumed;**
 * **`hunger` - This parameter takes an integer (`hunger=2`), whatever value it is, it's the amount of hunger it restores when consumed;**
 * **`meat` - This parameter takes a boolean, if the boolean value is `true` (`meat="true"`), it can be eaten by wolves;**
@@ -57,7 +57,8 @@
     **BEFORE ANYTHING!!! As these are parameters inside a parameter, any time you have to use a quote, you should use \\", otherwise the library will mess up.**
     * **`id` - The effect's ID, can be a modded effect (`effectX="id=\"statuz-effectz:hey-there-hello\""`) or not (`effectX="id=\"minecraft:regeneration\""`). In the case of vanilla effects, the namespace can be omitted (`effectX="id=\"absorption\""`);**
     * **`duration` - The amount of time in ticks the effect will last (`effectX="duration=1200"`), if not provided, the effect will last for 600 ticks or 30 seconds;**
-    * **`ambient` - The strength of the effect (`effectX="amplifier=3"`), if not provided, the effect will have an amplifier of 0;**
+    * **`amplifier` - The strength of the effect (`effectX="amplifier=3"`), if not provided, the effect will have an amplifier of 0;**
+    * **`ambient` - This parameter takes a boolean, if the boolean value is `true` (`effectX="ambient=\"true\""`), the particles will be transparent;**
     * **`showParticles` - This parameter takes a boolean, if the boolean value is `true` (`effectX="showParticles=\"true\""`), the particles will be visible;**
     * **`showIcon` - This parameter takes a boolean, if the boolean value is `true` (`effectX="showIcon=\"true\""`), the effect's icon will appear in-game;**
     * **`chance` - This parameter dictates the chance of a player having this effect (`effectX="chance=0.5"`), goes from 0.0 to 1.0, takes a float.**
