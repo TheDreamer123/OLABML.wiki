@@ -8,5 +8,4 @@
 **The `block` parameter takes the identifier of the block this item corresponds to, it can be modded (`block="hi:there"`) or not (`block="minecraft:fire"`), in the case of vanilla items, the namespace can be omitted (`block="soul_fire"`).**
 
 # Where example?
-**Okay, okay, 2 this time.**
-
+**Right here. You get 2 this time.**
