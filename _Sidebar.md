@@ -24,3 +24,4 @@
 # [Blocks](https://github.com/TheDreamer123/OLABML/wiki/Blocks)
 ### 1. **[Items are *sdoobid*, blocks. Now.](https://github.com/TheDreamer123/OLABML/wiki/Blocks#items-are-sdoobid-blocks-now)**
 ### 2. **[Blocks with no items?](https://github.com/TheDreamer123/OLABML/wiki/Blocks#blocks-with-no-items)**
+### 3. **[Where example?](https://github.com/TheDreamer123/OLABML/wiki/Blocks#where-example)**
