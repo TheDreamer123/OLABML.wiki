@@ -1,4 +1,4 @@
-# Items are *sdoobid*, real men code blocks 💪
+# Items are *sdoobid*, blocks. Now.
 
 # Blocks with no items?
 **Block items... Right...**
