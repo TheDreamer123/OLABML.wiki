@@ -1,6 +1,14 @@
 # Items are *sdoobid*, blocks. Now.
 **Got it...**
 
+**Similar to items, you might want to set a [mod ID](https://github.com/TheDreamer123/OLABML/wiki/Mod-ID#what-about-my-mods-id), as that can save you from forgetting to add the ID.**
+
+**Now that we got that covered, ~~please leave~~ let's get coding a block!**
+
+**Here's the simplest block you can code, your compiled code should look something like this:**
+
+`BLOCK name="your-block-name"`
+
 # Blocks with no items?
 **Block items... Right...**
 
