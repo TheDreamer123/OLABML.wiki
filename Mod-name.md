@@ -5,7 +5,7 @@
 
 **Now, the good stuff, to add your mod's name to a script your compiled code has to look something like:**
 
-`NAME name="Your mod's name goes here.";`
+**`NAME name="Your mod's name goes here.";`**
 
 **The `NAME` command can only take one parameter, and that is `name`**
 
