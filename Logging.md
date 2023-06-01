@@ -7,7 +7,7 @@
 
 **Quite simple, my friend! Simply write Brainfuck code that when executed looks something like this:**
 
-`LOG message="Your log message goes here.";`
+**`LOG message="Your log message goes here.";`**
 
 **When logging, the LOG command can take 2 parameters:**
 * **`message` - The message to be sent to the log;**
