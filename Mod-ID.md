@@ -7,7 +7,7 @@
 
 **When registering your mod's ID, you want your compiled code to look something like:**
 
-`MODID id="your-mod-id";`
+**`MODID id="your-mod-id";`**
 
 **The `MODID` command can only take one parameter, `id`.**
 
