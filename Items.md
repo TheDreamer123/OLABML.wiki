@@ -13,7 +13,7 @@
 
 **Let's create your first item! Your compiled code should look something like this:**
 
-`ITEM name="your-item-name";`
+**`ITEM name="your-item-name";`**
 
 **When creating an item, you have the following parameters available:**
 
