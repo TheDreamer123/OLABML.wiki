@@ -17,7 +17,7 @@
     * **`structure_void` - For `Material.STRUCTURE_VOID`;**
     * **`portal` - For `Material.PORTAL`;**
     * **`carpet` - For `Material.CARPET`;**
-    * **`plant` - ` - For `Material.PLANT`;**
+    * **`plant` - For `Material.PLANT`;**
     * **`underwater_plant` - For `Material.UNDERWATER_PLANT`;**
     * **`replaceable_plant` - For `Material.REPLACEABLE_PLANT`;**
     * **`nether_shoots` - For `Material.NETHER_SHOOTS`;**
