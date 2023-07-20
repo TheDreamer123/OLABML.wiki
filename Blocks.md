@@ -62,8 +62,9 @@
     * **`powder_snow` - For `Material.POWDER_SNOW`;**
     * **`frogspawn` - For `Material.FROGSPAWN`;**
     * **`froglight` - For `Material.FROGLIGHT`;**
-    * **`decorated_pot` - For `Material.DECORATED_POT`;**
+    * **`decorated_pot` - For `Material.DECORATED_POT`**
 * **`colorID` - Your block's map color. It takes an integer that corresponds to the color you pretend to use (`colorID=41`):**
+    * **`` - For ``;**
 
 # Blocks with no items?
 **Block items... Right...**
