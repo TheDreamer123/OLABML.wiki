@@ -40,6 +40,29 @@
     * **`shulker_box` - For `Material.SHULKER_BOX`;**
     * **`wood` - For `Material.WOOD`;**
     * **`nether_wood` - For `Material.NETHER_WOOD`;**
+    * **`bamboo_sapling` - For `Material.BAMBOO_SAPLING`;**
+    * **`bamboo` - For `Material.BAMBOO`;**
+    * **`wool` - For `Material.WOOL`;**
+    * **`tnt` - For `Material.TNT`;**
+    * **`leaves` - For `Material.LEAVES`;**
+    * **`glass` - For `Material.GLASS`;**
+    * **`ice` - For `Material.ICE`;**
+    * **`cactus` - For `Material.CACTUS`;**
+    * **`stone` - For `Material.STONE`;**
+    * **`metal` - For `Material.METAL`;**
+    * **`snow_block` - For `Material.SNOW_BLOCK`;**
+    * **`repair_station` - For `Material.REPAIR_STATION`;**
+    * **`barrier` - For `Material.BARRIER`;**
+    * **`piston` - For `Material.PISTON`;**
+    * **`moss_block` - For `Material.MOSS_BLOCK`;**
+    * **`gourd` - For `Material.GOURD`;**
+    * **`egg` - For `Material.EGG`;**
+    * **`cake` - For `Material.CAKE`;**
+    * **`amethyst` - For `Material.AMETHYST`;**
+    * **`powder_snow` - For `Material.POWDER_SNOW`;**
+    * **`frogspawn` - For `Material.FROGSPAWN`;**
+    * **`froglight` - For `Material.FROGLIGHT`;**
+    * **`decorated_pot` - For `Material.DECORATED_POT`;**
 
 # Blocks with no items?
 **Block items... Right...**
