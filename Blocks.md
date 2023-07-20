@@ -12,7 +12,7 @@
 **When creating a block, you have the following parameters available:**
 
 * **`name` - This is the only required parameter. Everything else is optional. It is used to register your block, whatever name you use here, will be your block's registry ID. It's where the [mod ID](https://github.com/TheDreamer123/OLABML/wiki/Mod-ID#what-about-my-mods-id) comes into play. You can either provide the namespace (`brainfuck-mod:blok`) or only provide the name (`blok`). In the first case, it'll use `brainfuck-mod` as the namespace, in the second case, it uses the mod ID you set, crashing the game if it's not found. The game also crashes if this parameter is not found.**
-* **`material` - Your block's material. It takes a string that corresponds to the material you pretend to use (material="sculk"):**
+* **`material` - Your block's material. It takes a string that corresponds to the material you pretend to use (`material="sculk"`):**
     * **`air` - For `Material.AIR`;**
     * **`structure_void` - For `Material.STRUCTURE_VOID`;**
     * **`portal` - For `Material.PORTAL`;**
@@ -63,6 +63,7 @@
     * **`frogspawn` - For `Material.FROGSPAWN`;**
     * **`froglight` - For `Material.FROGLIGHT`;**
     * **`decorated_pot` - For `Material.DECORATED_POT`;**
+* **`colorID` - Your block's map color. It takes an integer that corresponds to the color you pretend to use (`colorID=41`):**
 
 # Blocks with no items?
 **Block items... Right...**
