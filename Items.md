@@ -38,7 +38,7 @@
     * **`food_and_drink` - To add your item to the `Food & Drinks` group;**
     * **`ingredients` - To add your item to the `Ingredients` group;**
     * **`spawn_eggs` - To add your item to the `Spawn Eggs` group;**
-    * **`operator` - To add your item to the `Operator Utilities` group;**
+    * **`operator` - To add your item to the `Operator Utilities` group.**
 
 # I am hungy, how do I make my item make me not hungy?
 **Food, huh... Alright.**
