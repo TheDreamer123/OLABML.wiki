@@ -92,4 +92,4 @@
 
 **Which when compiled, would translate to something like:**
 
-`BLOCK name="brainfuck-mod:test_blok" material="sculk" soundGroup="netherite";`
+`ITEM name="brainfuck-mod:test" maxCount=4 food="true" hunger=4 saturation=0.3 effect0="id=\"speed\" duration=1200 amplifier=2 chance=0.3";`
