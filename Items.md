@@ -92,6 +92,27 @@
 
 **Which when compiled, would translate to something like:**
 
-`ITEM name="brainfuck-mod:test" maxCount=4 food="true" hunger=4 saturation=0.3 effect0="id=\"speed\" duration=1200 amplifier=2 chance=0.3";`
+`BLOCK name="brainfuck-mod:test_blok" material="sculk" soundGroup="netherite";`
 
-**And congratulations! Your first Brainfuck item was coded!**
+**Tada! You have a block now!**
+
+**Let's make a block item for this new block now.**
+
+**Your code should look something like:**
+```brainfuck
+++++[++++>---<]>-.++++++++++.+++.[----->+<]>.++++++++.[->++++<]>+.+++[-->+++<]>+
+.+++++++++++.[----->+<]>+.++++++++.-----[->++++<]>.[->+++<]>++.++++++++++.+++
+.------------.++++++++.-[->+++<]>-.+[-->+<]>+++.-[->+++<]>-.[--->+<]>----
+.+++[->+++<]>++.++++++++.+++++.--------.-[--->+<]>--.+[->+++<]>+.++++++++
+.+++[----->++<]>+.-[-->+++++<]>-.++.-----------.[----->+++<]>--.[->++<]>
+.+++[->+++<]>.[--->+<]>----.+.+[->+++<]>.+++.++++++++++.+++.----.+[++>---<]>
+.--.+[----->+<]>+.-------------.++++++++++++.--------.-[++++>-----<]>.+[-->+<]>+++
+.-[->+++<]>-.[--->+<]>----.+++[->+++<]>++.++++++++.+++++.--------.-[--->+<]>--
+.+[->+++<]>+.++++++++.+++[----->++<]>+.-[-->+++++<]>-.++.-----------.[----->+++<]>--
+.[->++<]>.+++[->+++<]>.[--->+<]>----.+.+[->+++<]>.+++.++++++++++.+++.----.+[++>---<]>
+.[----->+<]>+.
+```
+
+**Which when compiled, would translate to something like:**
+
+`BLOCK-ITEM block="brainfuck-mod:test_blok" name="brainfuck-mod:test_blok";`
