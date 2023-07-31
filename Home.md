@@ -23,3 +23,6 @@
 **Ah! A very good question! The library detects if you're in developer mode, if it does, it'll look for a `brainfuck-src` in your `resources` folder.**
 
 **Simply paste your scripts inside this folder. No need for further setup, download the jar, put it inside the mods folder, create a `brainfuck-src` folder on your `resources` folder, place all your scripts there and build the jar like normal.**
+
+# Tip
+**It would be best if you used the `c` command every time you write a new instruction.**
